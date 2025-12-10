@@ -1,0 +1,75 @@
+.recommendation-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.recommendation-panel.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.panel-header h2 {
+  margin: 0;
+  color: #667eea;
+  font-size: 1.6em;
+}
+
+.algorithm-badge {
+  background: #764ba2;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.recommendations-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.empty-state {
+  text-align: center;
+  color: #999;
+  padding: 20px;
+}
+
+.empty-state h3 {
+  margin: 0 0 10px 0;
+  color: #667eea;
+  font-size: 1.2em;
+}
+
+.empty-state p {
+  margin: 0;
+  color: #999;
+  font-size: 0.95em;
+}
+
+@media (max-width: 768px) {
+  .panel-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .panel-header h2 {
+    font-size: 1.3em;
+  }
+
+  .algorithm-badge {
+    align-self: flex-start;
+  }
+}

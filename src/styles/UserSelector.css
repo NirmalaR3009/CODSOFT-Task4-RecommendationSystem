@@ -1,0 +1,67 @@
+.user-selector {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border-left: 4px solid #667eea;
+}
+
+.user-selector label {
+  color: #667eea;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.user-selector select {
+  padding: 10px 15px;
+  border: 2px solid #667eea;
+  border-radius: 8px;
+  background: white;
+  color: #333;
+  font-size: 1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 150px;
+}
+
+.user-selector select:hover {
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+}
+
+.user-selector select:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+}
+
+.user-info {
+  color: #666;
+  font-size: 0.9em;
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.user-info strong {
+  color: #667eea;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .user-selector {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .user-selector select {
+    min-width: 120px;
+    padding: 8px 12px;
+  }
+
+  .user-info {
+    width: 100%;
+    text-align: center;
+    margin-left: 0;
+  }
+}
